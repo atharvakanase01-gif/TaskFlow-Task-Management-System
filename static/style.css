@@ -1,1 +1,15 @@
 *{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#17233b;font:16px system-ui,sans-serif}main{max-width:850px;margin:auto;padding:48px 20px}header{margin-bottom:28px}.eyebrow{font-size:12px;letter-spacing:2px;color:#52617a;font-weight:700}h1{font-size:52px;letter-spacing:-3px;margin:8px 0}h1 span{color:#2563eb}header p{color:#52617a;margin:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}.stats article,.panel{background:white;border:1px solid #dbe3ed;border-radius:16px;padding:20px}.stats article{color:#52617a}.stats strong{display:block;font-size:32px;color:#17233b}.panel{margin-bottom:16px}h2{font-size:19px;margin:0 0 16px}form{display:flex;gap:12px;align-items:end}label{font-size:13px;font-weight:600}form label:first-child{flex:1}input,select,button{font:inherit;border-radius:8px;padding:11px;border:1px solid #cbd5e1}form input,form select{display:block;width:100%;margin-top:6px}button{background:#2563eb;color:white;border:0;cursor:pointer;font-weight:600}button:hover{background:#1d4ed8}.heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.heading h2{margin:0}ul{padding:0;list-style:none}li{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #e2e8f0}.task-title{flex:1;overflow-wrap:anywhere}.done .task-title{text-decoration:line-through;color:#64748b}.tag{font-size:12px;background:#e2e8f0;padding:5px 9px;border-radius:20px}.High{background:#fee2e2;color:#991b1b}.Low{background:#dcfce7;color:#166534}.delete{background:#f1f5f9;color:#334155;font-size:13px}.delete:hover{background:#fee2e2;color:#991b1b}#error{color:#b91c1c;margin-bottom:0}footer{text-align:center;color:#64748b;font-size:13px;margin-top:28px}@media(max-width:550px){form{flex-direction:column;align-items:stretch}.stats article{padding:12px}.heading{flex-wrap:wrap}main{padding-top:25px}}
+/* Smooth button hover animation */
+button {
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+    transform: scale(0.98);
+}
