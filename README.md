@@ -1,54 +1,181 @@
-# TaskFlow — Personal Task Manager
 
-A lightweight full-stack task management application built with Python, Flask, SQLite and vanilla JavaScript.
+# 🌿 TaskFlow Zen — Mindful Productivity Platform
 
-## Features
-- Create and delete tasks with Low, Medium or High priority.
-- Mark tasks complete or pending.
-- Filter tasks and view live progress counts.
-- Store tasks persistently in SQLite.
-- REST API with input validation, parameterized SQL and automated tests.
+A modern full-stack productivity and task management application designed to promote mindful goal-setting, healthy habits, and balanced productivity.
 
-## Run locally
-Requires Python 3.10+.
+**Less stress. More progress.**
+
+## 🚀 Live Demo
+
+[Launch TaskFlow Zen](https://taskflow-task-management-system-97q8.onrender.com/)
+
+> Hosted on Render's free tier. The initial load may take longer after inactivity.
+
+## ✨ Key Features
+
+- 🌱 Modern wellness-inspired dashboard
+- 🎯 Create, manage and delete personal goals
+- 📊 Real-time circular progress visualization
+- 🏆 Gamified task completion and small wins
+- 💚 Motivational messages based on progress
+- 🚦 Low, Medium and High priority management
+- 🔍 Advanced task status filtering
+- 💾 SQLite database integration
+- 📱 Responsive mobile and desktop interface
+- 🎨 Nature-inspired graphics and smooth animations
+- 🔗 REST API with input validation
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+| --- | --- |
+| Python | Backend development |
+| Flask | Web application framework |
+| SQLite | Database management |
+| HTML5 | Frontend structure |
+| CSS3 | Responsive UI and animations |
+| JavaScript | Dynamic functionality |
+| REST API | Client-server communication |
+| Gunicorn | Production WSGI server |
+| Render | Cloud deployment |
+| Git & GitHub | Version control |
+
+## 🏗️ System Architecture
+
+Browser → HTML, CSS, JavaScript → Flask REST API → SQLite Database
+
+The frontend communicates with the Flask backend through REST API endpoints, enabling dynamic task management and real-time progress updates.
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+- Python 3.10 or higher
+- Git
+- Web browser
+
+### Clone the repository
 
 ```bash
-python -m venv .venv
+git clone https://github.com/atharvakanase01-gif/TaskFlow-Task-Management-System.git
+cd TaskFlow-Task-Management-System
 ```
 
-Activate on Windows PowerShell: `.\.venv\Scripts\Activate.ps1` (macOS/Linux: `source .venv/bin/activate`).
+### Install dependencies
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+```
+
+### Run the application
+
+```bash
 python app.py
 ```
 
-Open http://127.0.0.1:5000 in your browser. The database is created automatically.
+Open your browser and visit:
 
-## Run tests
+http://127.0.0.1:5000
+
+The SQLite database is initialized automatically.
+
+## 🧪 Automated Testing
+
+Run the included API tests:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-## REST API
+## 🔌 REST API Endpoints
 
-| Method | Endpoint | Purpose |
+| Method | Endpoint | Description |
 | --- | --- | --- |
-| GET | /api/tasks | List tasks |
-| POST | /api/tasks | Create a task (`title`, `priority`) |
-| PATCH | /api/tasks/<id> | Update completion (`done`: true/false) |
-| DELETE | /api/tasks/<id> | Delete a task |
+| GET | /api/tasks | Retrieve all tasks |
+| POST | /api/tasks | Create a new task |
+| PATCH | /api/tasks/{id} | Update completion status |
+| DELETE | /api/tasks/{id} | Delete a task |
 
-## Project structure
+The backend implements input validation and parameterized SQL queries.
+
+## 📂 Project Structure
 
 ```text
-app.py              Flask routes and SQLite logic
-requirements.txt    Python dependencies
-templates/          HTML interface
-static/             CSS and JavaScript
-tests/              API tests
+TaskFlow/
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+├── static/
+│   ├── app.js
+│   └── style.css
+├── templates/
+│   └── index.html
+└── tests/
+    └── test_app.py
 ```
 
-## Scope and future improvements
-This is a local, single-user portfolio demo. Authentication, task editing, due dates and production deployment are possible extensions. Do not expose it publicly as-is.
+## ☁️ Cloud Deployment
+
+The application is deployed on Render using Python and Gunicorn.
+
+Build command:
+
+```bash
+pip install -r requirements.txt gunicorn
+```
+
+Start command:
+
+```bash
+gunicorn "app:create_app()"
+```
+
+## 📌 Future Enhancements
+
+- User authentication and registration
+- AI-powered productivity recommendations
+- Daily habit tracking
+- Mood and wellness tracking
+- Water intake tracking
+- Productivity streaks and achievements
+- Weekly and monthly analytics
+- Kanban board
+- PostgreSQL database integration
+- Personalized user dashboards
+- Dark mode
+- Docker and CI/CD integration
+
+## 📚 Learning Outcomes
+
+This project demonstrates practical experience in:
+
+- Full-stack software development
+- REST API design and implementation
+- Database integration and CRUD operations
+- Responsive frontend development
+- Software testing and debugging
+- Git and GitHub workflows
+- Cloud application deployment
+
+## ⚠️ Project Limitations
+
+TaskFlow Zen is an educational portfolio demonstration.
+
+The current version does not include user authentication. Visitors share the same task workspace, and stored data may reset when the free hosting instance restarts.
+
+Do not enter confidential or sensitive personal information.
+
+## 👨‍💻 Developer
+
+**Atharva Kanase**
+
+Aspiring Software Developer | Python | Full Stack Development | Generative AI
+
+[GitHub Profile](https://github.com/atharvakanase01-gif)
+
+---
+
+🌱 Breathe. Focus. Grow.
+
+⭐ If you find this project useful, consider starring the repository.
