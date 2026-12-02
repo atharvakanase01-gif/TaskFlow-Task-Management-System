@@ -13,6 +13,13 @@ function render() {
   $('total').textContent = tasks.length;
   $('completed').textContent = tasks.filter(t=>t.done).length;
   $('pending').textContent = tasks.filter(t=>!t.done).length;
+  const done = tasks.filter(t=>t.done).length;
+  const percent = tasks.length ? Math.round(done / tasks.length * 100) : 0;
+  $('progress').style.setProperty('--progress', percent + '%');
+  $('percent').textContent = percent + '%';
+  $('wins').textContent = done + ' small wins';
+  $('progress').setAttribute('aria-label', percent + '% complete');
+  $('encourage').textContent = tasks.length && done === tasks.length ? 'All goals achieved. Enjoy a break!' : 'Small steps make meaningful progress.';
   const filter = $('filter').value;
   const visible = tasks.filter(t=>filter==='all' || (filter==='done' ? t.done : !t.done));
   $('tasks').replaceChildren();
