@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TaskFlow | Task Manager</title><link rel="stylesheet" href="/static/style.css"><script src="/static/app.js" defer></script></head>
+<body><main><header><span class="eyebrow">PERSONAL PRODUCTIVITY</span><h1>TaskFlow<span>.</span></h1><p>Plan your work. Track your progress.</p></header>
+<section class="stats" aria-label="Task statistics"><article>Total<strong id="total">0</strong></article><article>Pending<strong id="pending">0</strong></article><article>Completed<strong id="completed">0</strong></article></section>
+<section class="panel"><h2>Add a task</h2><form id="form"><label>Task name<input id="title" maxlength="120" required placeholder="What needs to be done?"></label><label>Priority<select id="priority"><option>Low</option><option selected>Medium</option><option>High</option></select></label><button>Add task</button></form><p id="error" role="alert"></p></section>
+<section class="panel"><div class="heading"><h2>Your tasks</h2><label>Filter <select id="filter"><option value="all">All tasks</option><option value="pending">Pending</option><option value="done">Completed</option></select></label></div><ul id="tasks"></ul></section><footer>TaskFlow · Flask + SQLite + JavaScript</footer></main></body></html>
